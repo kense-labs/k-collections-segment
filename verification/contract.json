@@ -1,0 +1,8 @@
+{
+  "scope": "迭代式最大值线段树，支持单点更新与闭区间 [left, right] O(log n) 最大值查询，与朴素扫描模型严格一致。",
+  "domain": "长度 5 数组上枚举所有区间端点 left=-1..5 与 right=0..5，核对单点区间合法、非法区间拒绝与精确最大值。",
+  "mutant": [
+    "if left < 0 || right < left || right >= st.n",
+    "if left < 0 || right <= left || right >= st.n"
+  ]
+}
