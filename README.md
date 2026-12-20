@@ -1,6 +1,6 @@
 # k-collections-segment
 
-K0100 · 线段树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0100 · 线段树 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 迭代式最大值线段树，支持单点更新与闭区间 [left, right] O(log n) 最大值查询，与朴素扫描模型严格一致。
 
@@ -11,7 +11,7 @@ K0100 · 线段树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collections_segment;`：
 
 ```sh
-k add kense-labs/k-collections-segment --version "^0.1.0"
+k add kense-labs/k-collections-segment --version "^0.1.1"
 k lock
 k audit
 ```
