@@ -1,4 +1,4 @@
-namespace core;
+namespace collections_segment_core;
 import std;
 
 fn max_i64(a: i64, b: i64) -> i64 {
