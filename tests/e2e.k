@@ -18,5 +18,9 @@ fn main() {
     // 03: point update reflects immediately
     assert(collections_segment::update_point(st, 1, 42) == 0);
     assert(collections_segment::range_max(st, 0, 2, m) == 0 && m == 42);
+
+    // 04: invalid update_point index & ok diagnostic
+    assert(collections_segment::update_point(st, -1, 1) == 1);
+    assert(collections_segment::segment_diagnostic(0) == "ok");
     print("E2E OK");
 }
