@@ -22,5 +22,13 @@ fn main() {
     // 04: invalid update_point index & ok diagnostic
     assert(collections_segment::update_point(st, -1, 1) == 1);
     assert(collections_segment::segment_diagnostic(0) == "ok");
+    // 05: build_from, get_point, add_point, total_max, clear
+    var st2 = collections_segment::SegmentTree { .. };
+    assert(collections_segment::build_from(st2, init[..]) == 0 && st2.n == 5);
+    assert(collections_segment::get_point(st2, 2, m) == 0 && m == 9);
+    assert(collections_segment::total_max(st2, m) == 0 && m == 9);
+    assert(collections_segment::add_point(st2, 4, 10) == 0 && collections_segment::total_max(st2, m) == 0 && m == 17);
+    collections_segment::clear(st2);
+    assert(collections_segment::total_max(st2, m) == 0 && m == 0);
     print("E2E OK");
 }

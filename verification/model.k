@@ -29,4 +29,13 @@ fn main() {
             k += 1;
         }
     }
+    var st2 = collections_segment::SegmentTree { .. };
+    let brc = collections_segment::build_from(st2, arr[..]);
+    var gp: i64 = 0;
+    var tm: i64 = 0;
+    let _ = collections_segment::add_point(st2, 0, 30);
+    let ok2 = brc == 0 && collections_segment::get_point(st2, 0, gp) == 0 && gp == 26 && collections_segment::total_max(st2, tm) == 0 && tm == 26;
+    collections_segment::clear(st2);
+    let _ = collections_segment::total_max(st2, tm);
+    law(k, true, ok2, tm == 0);
 }

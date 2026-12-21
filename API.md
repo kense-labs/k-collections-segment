@@ -3,8 +3,14 @@
 建议导入名为 `collections_segment`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-range_max(input, options) -> Result
-segment_diagnostic(error) -> Diagnostic
+build_from(st: SegmentTree&, vals: const i64[:]) -> i64
+update_point(st: SegmentTree&, idx: i64, val: i64) -> i64
+add_point(st: SegmentTree&, idx: i64, delta: i64) -> i64
+get_point(st: SegmentTree&, idx: i64, out: i64&) -> i64
+range_max(st: SegmentTree&, left: i64, right: i64, out: i64&) -> i64
+total_max(st: SegmentTree&, out: i64&) -> i64
+clear(st: SegmentTree&)
+segment_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

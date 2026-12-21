@@ -2,6 +2,12 @@
 
 All notable changes to `k-collections-segment` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `build_from`, `get_point`, `add_point`, `total_max`, and `clear` operations to `collections_segment`.
+- Extended E2E tests and verification model to cover the new APIs.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
