@@ -4,5 +4,12 @@
   "mutant": [
     "if left < 0 || right < left || right >= st.n",
     "if left < 0 || right <= left || right >= st.n"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 43,
+    "prefix": 42,
+    "previousFull": 42,
+    "previousSource": "fbb3921bd3e8fc8072032ef2c92271a3a12f8715",
+    "preservedRowsSha256": "7a9705bdf23457f78936e09ce22e906acbe2b009b73739259f8c40be3981fb4d"
+  }
 }
