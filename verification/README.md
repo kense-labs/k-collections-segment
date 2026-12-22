@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `fbb3921bd3e8fc8072032ef2c92271a3a12f8715`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `719cab7f0f81d7252c7a47af49cc6890b98227cb`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为迭代式最大值线段树，支持单点更新与闭区间 [left, right] O(log n) 最大值查询，与朴素扫描模型严格一致。
-- [独立判据及枚举](model.k) 生成 42 个观察值，期望为真的有 15 个，为假的有 27 个。
+- [独立判据及枚举](model.k) 生成 43 个观察值，期望为真的有 16 个，为假的有 27 个。
 - 输入边界为长度 5 数组上枚举所有区间端点 left=-1..5 与 right=0..5，核对单点区间合法、非法区间拒绝与精确最大值。
-- 契约文件 SHA-256 为 `93899ccc5679873132b5d976b6a3ae113bf1b01aaa0087fd5d4cc12e79ff159f`。
+- 契约文件 SHA-256 为 `36d7529eb44556d69ac4f6fc45b8d91f7db453c5d729792ec74e984750126eae`。
 
 ## 结果
 
 ```text
-states: 83 generated, 42 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=41 Evaluate=41
-VERDICT: PASS
 states: 85 generated, 43 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=42 Evaluate=42
+VERDICT: PASS
+states: 87 generated, 44 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=43 Evaluate=43
 VERDICT: PASS
 ```
 
